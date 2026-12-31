@@ -338,6 +338,11 @@ body {
 .post-content ul, .post-content ol { padding-left: 1.5rem; }
 .post-content li { margin: 0.3rem 0; }
 
+.post-content img {
+  max-width: 100%;
+  height: auto;
+}
+
 .post-content table {
   border-collapse: collapse;
   width: 100%;
